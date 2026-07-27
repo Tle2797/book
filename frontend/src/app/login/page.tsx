@@ -6,6 +6,7 @@ import {
   BookOpen,
   CheckCircle2,
   Clock3,
+  KeyRound,
   LibraryBig,
   LoaderCircle,
   Search,
@@ -217,20 +218,12 @@ export default function LoginPage() {
               </div>
 
               <div>
-                <div className="mb-2 flex items-center justify-between gap-3">
-                  <label
-                    className="text-sm font-semibold text-slate-800"
-                    htmlFor="password"
-                  >
-                    รหัสผ่าน
-                  </label>
-                  <Link
-                    href="/forgot-password"
-                    className="text-xs font-semibold text-blue-700 transition hover:text-blue-800 hover:underline"
-                  >
-                    ลืมรหัสผ่าน?
-                  </Link>
-                </div>
+                <label
+                  className="mb-2 block text-sm font-semibold text-slate-800"
+                  htmlFor="password"
+                >
+                  รหัสผ่าน
+                </label>
                 <PasswordInput
                   id="password"
                   autoComplete="current-password"
@@ -240,6 +233,15 @@ export default function LoginPage() {
                   error={errors.password?.message}
                   {...register("password")}
                 />
+                <div className="mt-3 flex justify-center">
+                  <Link
+                    href="/forgot-password"
+                    className="inline-flex items-center gap-1.5 rounded-lg px-2 py-1 text-xs font-semibold text-blue-700 transition hover:bg-blue-50 hover:text-blue-800 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-100"
+                  >
+                    <KeyRound aria-hidden="true" size={14} />
+                    ลืมรหัสผ่าน?
+                  </Link>
+                </div>
               </div>
 
               <button
