@@ -32,7 +32,13 @@ export function AuthCard({
           <h1 className="text-2xl font-semibold tracking-tight text-slate-950">
             {title}
           </h1>
-          <p className="mt-2 text-sm leading-6 text-slate-600">{description}</p>
+          <p
+            className={`mt-2 text-sm leading-6 text-slate-600 ${
+              centeredHeader ? "text-left" : ""
+            }`}
+          >
+            {description}
+          </p>
         </div>
         {children}
         <div className="mt-6 border-t border-slate-100 pt-5 text-center text-sm text-slate-600">
