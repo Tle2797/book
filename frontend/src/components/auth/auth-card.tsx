@@ -6,6 +6,8 @@ interface AuthCardProps {
   description: string;
   children: ReactNode;
   footer: ReactNode;
+  centeredHeader?: boolean;
+  headerIcon?: ReactNode;
 }
 
 export function AuthCard({
@@ -13,13 +15,19 @@ export function AuthCard({
   description,
   children,
   footer,
+  centeredHeader = false,
+  headerIcon,
 }: AuthCardProps) {
   return (
     <main className="flex min-h-screen items-center justify-center bg-slate-50 px-4 py-10">
       <section className="w-full max-w-md rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
-        <div className="mb-7">
-          <div className="mb-5 flex h-11 w-11 items-center justify-center rounded-xl bg-blue-600 text-white">
-            <BookOpen aria-hidden="true" size={22} />
+        <div className={`mb-7 ${centeredHeader ? "text-center" : ""}`}>
+          <div
+            className={`mb-5 flex h-11 w-11 items-center justify-center rounded-xl bg-blue-600 text-white ${
+              centeredHeader ? "mx-auto" : ""
+            }`}
+          >
+            {headerIcon ?? <BookOpen aria-hidden="true" size={22} />}
           </div>
           <h1 className="text-2xl font-semibold tracking-tight text-slate-950">
             {title}
@@ -34,4 +42,3 @@ export function AuthCard({
     </main>
   );
 }
-

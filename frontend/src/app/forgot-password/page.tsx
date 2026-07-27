@@ -137,6 +137,8 @@ export default function ForgotPasswordPage() {
     <AuthCard
       title={stepTitle[step]}
       description={stepDescription[step]}
+      centeredHeader
+      headerIcon={<KeyRound aria-hidden="true" size={22} />}
       footer={
         step === "complete" ? null : (
           <Link
