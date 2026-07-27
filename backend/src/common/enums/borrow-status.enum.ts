@@ -1,0 +1,7 @@
+export enum BorrowStatus {
+  PENDING = 'PENDING',
+  BORROWED = 'BORROWED',
+  RETURNED = 'RETURNED',
+  REJECTED = 'REJECTED',
+  OVERDUE = 'OVERDUE',
+}
