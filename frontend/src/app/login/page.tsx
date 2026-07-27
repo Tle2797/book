@@ -217,20 +217,12 @@ export default function LoginPage() {
               </div>
 
               <div>
-                <div className="mb-2 flex items-center justify-between gap-3">
-                  <label
-                    className="text-sm font-semibold text-slate-800"
-                    htmlFor="password"
-                  >
-                    รหัสผ่าน
-                  </label>
-                  <Link
-                    href="/forgot-password"
-                    className="text-xs font-semibold text-blue-700 transition hover:text-blue-800 hover:underline"
-                  >
-                    ลืมรหัสผ่าน?
-                  </Link>
-                </div>
+                <label
+                  className="mb-2 block text-sm font-semibold text-slate-800"
+                  htmlFor="password"
+                >
+                  รหัสผ่าน
+                </label>
                 <PasswordInput
                   id="password"
                   autoComplete="current-password"
@@ -240,6 +232,14 @@ export default function LoginPage() {
                   error={errors.password?.message}
                   {...register("password")}
                 />
+                <div className="mt-3 flex justify-end">
+                  <Link
+                    href="/forgot-password"
+                    className="text-xs font-semibold text-blue-700 transition hover:text-blue-800 hover:underline"
+                  >
+                    ลืมรหัสผ่าน?
+                  </Link>
+                </div>
               </div>
 
               <button

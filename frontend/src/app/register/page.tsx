@@ -2,7 +2,6 @@
 
 import { zodResolver } from "@hookform/resolvers/zod";
 import {
-  ArrowLeft,
   ArrowRight,
   BookOpen,
   CheckCircle2,
@@ -169,25 +168,18 @@ export default function RegisterPage() {
 
         <div className="flex items-center justify-center px-5 py-8 sm:px-10 lg:px-12 xl:px-16">
           <div className="w-full max-w-2xl">
-            <div className="mb-7 flex items-center justify-between gap-4">
-              <div className="flex items-center gap-3 lg:hidden">
-                <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-blue-600 text-white shadow-lg shadow-blue-200">
-                  <BookOpen aria-hidden="true" size={23} />
-                </div>
-                <div>
-                  <p className="font-bold tracking-tight text-slate-950">
-                    Library MS
-                  </p>
-                  <p className="text-xs text-slate-500">ระบบห้องสมุดออนไลน์</p>
-                </div>
+            <div className="mb-7 flex items-center gap-3 lg:hidden">
+              <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-blue-600 text-white shadow-lg shadow-blue-200">
+                <BookOpen aria-hidden="true" size={23} />
               </div>
-              <Link
-                href="/login"
-                className="ml-auto inline-flex items-center gap-1.5 rounded-lg px-2 py-1.5 text-xs font-semibold text-slate-600 transition hover:bg-slate-100 hover:text-blue-700 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-100"
-              >
-                <ArrowLeft aria-hidden="true" size={15} />
-                กลับหน้าเข้าสู่ระบบ
-              </Link>
+              <div>
+                <p className="font-bold tracking-tight text-slate-950">
+                  Library MS
+                </p>
+                <p className="text-xs text-slate-500">
+                  ระบบห้องสมุดออนไลน์
+                </p>
+              </div>
             </div>
 
             <div className="mb-7">
